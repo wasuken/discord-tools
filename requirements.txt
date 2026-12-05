@@ -20,7 +20,7 @@ kiwisolver==1.4.9
 lxml==6.1.0
 matplotlib==3.10.8
 multidict==6.7.1
-nltk==3.10.3
+nltk==3.10.4
 numpy==2.4.2
 packaging==26.0
 pillow==12.3.0
